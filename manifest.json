@@ -1,0 +1,9 @@
+{
+  "name": "2027 Life OS",
+  "short_name": "Life OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "icons": []
+}
