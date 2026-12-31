@@ -1,30 +1,30 @@
-<!doctype html>
-<html lang="en-GB"><head>
-<meta charset="utf-8">
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Athlete OS 2027</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>2027 Life OS</title>
-<meta name="theme-color" content="#0a0814">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Life OS">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png">
-<link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="styles.css">
-</head><body>
-<div id="bg" aria-hidden="true"></div>
-<main id="view"></main>
-<nav id="tabs"></nav>
-<div id="sheet" hidden><div class="shade" data-a="close"></div><div class="panel" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetbody"></div></div></div>
-<button id="rest" data-a="stoprest" hidden></button>
-<div id="toast" role="status"></div>
-<script src="app.js"></script>
-<script src="gym.js"></script>
-<script src="rugby.js"></script>
-<script src="ski.js"></script>
-<script src="calendar.js"></script>
-<script src="wardrobe.js"></script>
-<script src="year.js"></script>
-<script src="boot.js"></script>
-</body></html>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#080510">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--p:#a855f7;--l:#c084fc;--g:#34d399;--t:#f3edff;--m:#a99cc4}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,Inter,sans-serif;color:var(--t);min-height:100vh;background:#080510}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1px 1px at 20% 30%,#fff,#0000 100%) 0 0/170px 190px,radial-gradient(1px 1px at 70% 60%,#c9b8ff,#0000 100%) 0 0/130px 150px,radial-gradient(60% 40% at 85% 5%,#7c2ee066,#0000),radial-gradient(70% 50% at 0 60%,#4c1d9555,#0000),radial-gradient(50% 30% at 90% 90%,#2563eb33,#0000),#080510}
+main{max-width:1000px;margin:auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 96px)}
+h1,h2{font-family:"Avenir Next Condensed","Arial Narrow",sans-serif;margin:0 0 10px;font-weight:800}h1{font-size:30px}h2{font-size:20px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));margin-top:12px}
+.card{background:linear-gradient(150deg,#291a48cc,#100822dd);border:1px solid #a855f755;border-radius:18px;padding:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px #0008,inset 0 1px #fff1}
+.hero{position:relative;height:230px;border-radius:22px;overflow:hidden;border:1px solid #a855f766}.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:absolute;left:18px;top:16px;text-shadow:0 2px 12px #000}.hero h1{font-size:38px;font-style:italic;line-height:1}
+.row{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #a855f722}.row>span{flex:1;min-width:0;overflow-wrap:anywhere}small{display:block;color:var(--m)}
+input,select,textarea{width:100%;background:#0d071a;color:var(--t);border:1px solid #a855f755;border-radius:11px;padding:11px;font:16px inherit;margin-bottom:8px}
+button,.btn{background:linear-gradient(90deg,#7e22ce,#a855f7);color:#fff;border:0;border-radius:11px;padding:11px 16px;font-weight:700;box-shadow:0 0 18px #a855f766;cursor:pointer}
+.x{background:none;box-shadow:none;color:var(--m);padding:8px}
+.px{width:30px;height:30px;padding:0;flex:none;border-radius:0;background:#0d071a;border:3px solid var(--l);box-shadow:3px 3px 0 #4c1d95}
+.px.on{background:var(--p);animation:pop .35s steps(4)}.px.on:after{content:"";display:block;width:4px;height:4px;margin:8px 0 0 3px;box-shadow:0 4px #fff,4px 8px #fff,8px 4px #fff,12px 0 #fff,16px -4px #fff}
+@keyframes pop{50%{transform:scale(1.35)}}
+.ring{width:140px;height:140px;border-radius:50%;margin:auto;display:grid;place-items:center;background:conic-gradient(var(--g),var(--p) calc(var(--v)*1%),#2a1b4a 0)}
+.ring b{width:112px;height:112px;border-radius:50%;background:#130a25;display:grid;place-items:center;font-size:32px}
+.bars{display:flex;gap:8px;height:120px;align-items:end;text-align:center}.bars div{flex:1}.bars i{display:block;background:linear-gradient(var(--l),#6b21a8);border-radius:6px 6px 0 0;min-height:3px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:#0d071aee;border-top:1px solid #a855f755;padding:6px 4px calc(env(safe-area-inset-bottom) + 6px)}
+nav button{flex:1;max-width:110px;background:none;box-shadow:none;color:var(--m);font-size:11px;padding:6px 0}nav button b{display:block;font-size:20px}nav .on{color:var(--l);text-shadow:0 0 12px var(--p)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.cal button{padding:9px 0;background:none;box-shadow:none}.cal .on{background:var(--p)}.cal .has{border-bottom:3px solid var(--g)}
+img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><main id="v"></main><nav id="n"></nav><script src="app.js"></script></body></html>
