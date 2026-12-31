@@ -1,32 +1,16 @@
-2027 LIFE OS — PERFORMANCE EDITION v2.0
+2027 LIFE OS — PURPLE NEBULA PREMIUM EDITION
 
-NEW
-- Interactive stylised anatomy illustration with drag rotation and front/back view.
-- Muscle-group recovery check-ins and notes.
-- Performance ranks: Starter, Bronze, Silver, Gold, Diamond, Elite.
-- Approval-first planning proposals; approve or discard before calendar changes.
-- Secure AI backend configuration placeholder.
-- Apple Health / Amazfit Zepp JSON summary import bridge and template.
+This is a visual redesign of the existing Performance Edition. It keeps the existing app sections, local data key (lifeos2027_v12), tracking forms, and browser storage behaviour. It changes the visual theme to a deep purple / violet glassmorphism style with a purple nebula background, violet accents, glowing cards, and updated navigation and dashboard styling.
 
-LIMITATIONS
-- Anatomy is a stylised interactive illustration, not a medically accurate 3D model.
-- Live AI is not connected; offline proposals are rule-based.
-- Safari web apps cannot directly access Apple Health / HealthKit. Use an iPhone Shortcut or trusted companion bridge to export selected summaries.
-- Direct Zepp syncing is not active and depends on supported API access.
-- Wearable import is manual JSON import, not automatic background sync.
+INSTALL
+1. Make a backup first: open your current app > Settings > Export backup.
+2. Extract this ZIP.
+3. In your GitHub repository, upload index.html, manifest.json and sw.js, replacing the existing files.
+4. Commit the changes.
+5. Wait for GitHub Pages to publish, then hard-refresh the site with Ctrl+F5.
+6. If the old version remains, close the tab and reopen the website. The service worker cache has a new version.
 
-IPHONE INSTALL
-1. Extract this ZIP.
-2. Upload index.html, manifest.json and sw.js to an HTTPS static website host.
-3. Open the website in Safari on iPhone.
-4. Tap Share, then Add to Home Screen.
-
-UPDATES
-1. Export a backup in Settings first.
-2. Replace the website files at the same HTTPS address.
-3. Keep the same URL and Home Screen icon.
-4. Close and reopen the app. If needed, refresh the website in Safari.
-5. Import your backup if entries are missing.
-
-DATA
-Entries are stored locally in this browser, not synced to the cloud. Export backups regularly.
+IMPORTANT
+- Your existing app data is stored locally in each browser/device. GitHub Pages does not sync data between devices.
+- This package does not claim to add a live Jarvis connection, true anatomical 3D model, or automatic wearable sync. Those need separate technical work.
+- Export a backup before updating.
