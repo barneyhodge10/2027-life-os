@@ -1,44 +1,37 @@
-2027 LIFE OS — PURPLE NEBULA COMPLETE EDITION
+2027 LIFE OS — NEBULA PREMIUM EDITION
+=====================================
 
-A premium dark-purple / violet glass interface for your personal planning and progression workspace.
+This is a redesigned, responsive Life OS prototype with a premium dark violet visual system.
 
-INCLUDED SECTIONS
-- Overview dashboard and personal performance/consistency score
-- Calendar and event planner
-- Daily habits and quick checklist
-- Daily review: 1–5 reflection, wins, tomorrow focus, review history
-- Streak tracker: current and best run of saved daily reviews
-- Pixel-style daily task checkboxes
-- Goals and life areas
-- Training log and rugby kick tracker
-- Freestyle skiing: session journal, skill library, category and progression status
-- Wardrobe: add clothing items, categories, colours, brands and optional photos
-- Outfit generator using items saved in your wardrobe; save outfit combinations
-- Meal photo journal
-- Recovery check-in and muscle-group check-ins
-- Anatomy page with the existing rotatable illustrated model
-- Body/performance rank based on recorded consistency and goals, not appearance
-- AI planning proposal workflow with explicit approve/discard controls
-- Wearable JSON import template for manually exported summaries
-- Browser data export/import and accent-colour settings
+RUN
+1. Extract the ZIP.
+2. Open index.html in Chrome or Edge.
+3. Data is saved locally in that browser using localStorage.
 
-INSTALL ON WINDOWS / GITHUB PAGES
-1. In your current Life OS, open Settings and export a backup if you have data you want to keep.
-2. Extract this ZIP.
-3. Open the LifeOS_Purple_Premium folder.
-4. Upload index.html, manifest.json, sw.js and README.txt to the root of your existing GitHub repository, replacing the matching files.
-5. Commit the changes and wait for GitHub Pages to publish.
-6. Open the site and hard-refresh with Ctrl+F5. On iPhone, close and reopen the Home Screen app if it shows an old cached version.
+INCLUDED WORKSPACES
+Dashboard, Daily Review, Personal Goals, Calendar, Gym, Rugby, Freestyle Skiing,
+Wardrobe, Nutrition, Anatomy & Recovery Map, Recovery, AI Assistant demo, Settings.
 
-DATA AND LIMITATIONS
-- Data is stored in browser localStorage on the device/browser where you use the app. It does not automatically sync between your phone and laptop.
-- Export a backup before replacing versions or clearing browser data.
-- Wardrobe photos are stored in browser data; large photos can use substantial storage. Use reasonably sized images.
-- Outfit suggestions are generated from your saved catalogue using local rules. They are not a live cloud AI stylist and do not fetch live weather.
-- Ski progression is a personal log and skill-status tracker, not a coaching or trick-instruction system.
-- The AI area currently provides an offline planning proposal workflow and optional backend URL field. It is not a completed live Jarvis connection; do not enter secret API keys in the browser app.
-- Wearable information is imported from a JSON summary file. Direct Amazfit / Zepp / Apple Health synchronisation is not included in this package.
-- The anatomy page uses the existing illustrated model with rotation controls; it is not a fully rigged medical-grade 3D anatomy model.
-- Recovery and performance indicators are personal tracking aids, not medical advice or a measure of body appearance.
+FUNCTIONALITY
+- Personal goals and daily pixel-style checklists
+- Daily rating and reflection history
+- Streak calculation from check-ins
+- Calendar event creation
+- Gym, rugby, ski and meal journals
+- Ski skill progression statuses
+- Wardrobe catalogue and outfit combinations from entered items
+- Self-reported muscle/recovery check-ins
+- Local JSON backup and restore
 
-Keep the same site address when updating so your Home Screen shortcut continues to work. Browser storage should remain available on the same device and site, but always keep an exported backup.
+IMPORTANT LIMITATIONS
+This is a client-side prototype. Data remains in the browser and does not sync between
+devices automatically. The AI screen is a demo and does not connect to Ollama/Jarvis.
+There is no live Amazfit/Zepp or Apple Health integration. The anatomy view is an
+illustrative body map, not a fully rotatable anatomical 3D model. Outfit generation
+uses simple local rules rather than a cloud AI. No external account or backend is included.
+
+BACKUP
+Use Settings → Export backup JSON regularly. Import it on another browser/device to
+restore the saved data manually.
+
+The app can be hosted using GitHub Pages or opened locally.

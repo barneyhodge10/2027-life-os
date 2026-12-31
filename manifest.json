@@ -1,1 +1,9 @@
-{"name":"2027 Life OS","short_name":"Life OS","start_url":"./","display":"standalone","background_color":"#090513","theme_color":"#10091f","icons":[]}
+{
+  "name": "2027 Life OS \u2014 Nebula",
+  "short_name": "Life OS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080711",
+  "theme_color": "#090711",
+  "icons": []
+}
