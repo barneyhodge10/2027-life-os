@@ -3,7 +3,7 @@
 PUT IT ON GITHUB
 1. If you have data in the old site, open it and use Settings > Export backup first.
 2. Unzip this folder.
-3. In your GitHub repository, tap Add file > Upload files and add ALL the files (not the folder itself),
+3. In your GitHub repository, tap Add file > Upload files and add ALL the files (not the folder itself) - there are 22, including 6 background pictures,
    next to where the old index.html is. Commit.
 4. Wait a minute, then open your site in Safari.
 
